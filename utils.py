@@ -5,7 +5,7 @@ Utility functions for the P2P monitoring application
 import time
 import random
 from datetime import datetime, timedelta
-from typing import Dict, Any, List
+from typing import Dict, Any, List, Optional
 import pandas as pd
 
 def format_currency(amount: float, currency: str = "PEN") -> str:

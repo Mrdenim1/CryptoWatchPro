@@ -347,7 +347,7 @@ def render_opportunities_table(filtered_spreads: pd.DataFrame):
         'max_arbitrage_amount': 'Max Amount'
     }
     
-    display_df = display_data[display_columns].rename(columns=column_names)
+    display_df = pd.DataFrame(display_data[display_columns]).rename(columns=column_names)
     
     # Display with formatting
     st.dataframe(
