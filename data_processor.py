@@ -108,21 +108,21 @@ class P2PDataProcessor:
 
                     spread_data = {
                         'crypto': crypto,
-                        'buy_from_price': lowest_sell_price,  # Price where we BUY
-                        'sell_to_price': highest_buy_price,   # Price where we SELL
-                        'spread_absolute': spread_absolute,
-                        'spread_percentage': spread_percentage,
+                        'buy_from_price': float(lowest_sell_price),  # Price where we BUY
+                        'sell_to_price': float(highest_buy_price),   # Price where we SELL
+                        'spread_absolute': float(spread_absolute),
+                        'spread_percentage': float(spread_percentage),
                         'buy_from_merchant': best_sell_offer['merchant_name'],  # Where we buy from
                         'sell_to_merchant': best_buy_offer['merchant_name'],    # Where we sell to
                         'buy_from_platform': best_sell_offer['platform'],
                         'sell_to_platform': best_buy_offer['platform'],
                         'buy_from_link': best_sell_offer['link'],
                         'sell_to_link': best_buy_offer['link'],
-                        'max_arbitrage_amount': max_arbitrage_amount,
-                        'buy_available': best_sell_offer['available_amount'],
-                        'sell_available': best_buy_offer['available_amount'],
-                        'profit_potential': profit_info['absolute_profit'],
-                        'roi_percentage': profit_info['roi'],
+                        'max_arbitrage_amount': float(max_arbitrage_amount),
+                        'buy_available': float(best_sell_offer['available_amount']),
+                        'sell_available': float(best_buy_offer['available_amount']),
+                        'profit_potential': float(profit_info['absolute_profit']),
+                        'roi_percentage': float(profit_info['roi']),
                         'buy_min_limit': best_sell_offer['min_limit'],
                         'buy_max_limit': best_sell_offer['max_limit'],
                         'sell_min_limit': best_buy_offer['min_limit'],
