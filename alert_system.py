@@ -53,9 +53,9 @@ class AlertSystem:
         except Exception as e:
             logger.error(f"Error saving alert history: {e}")
 
-    def set_thresholds(self, min_spread_percentage: float = None, 
-                      min_profit_amount: float = None,
-                      min_roi_percentage: float = None):
+    def set_thresholds(self, min_spread_percentage: Optional[float] = None, 
+                      min_profit_amount: Optional[float] = None,
+                      min_roi_percentage: Optional[float] = None):
         """Update alert thresholds"""
         if min_spread_percentage is not None:
             self.alert_thresholds['min_spread_percentage'] = min_spread_percentage
@@ -176,14 +176,14 @@ class AlertSystem:
         return (
             f"🚨 HIGH PROFIT OPPORTUNITY DETECTED! 🚨\n\n"
             f"💰 {opportunity['crypto']} Arbitrage Opportunity\n"
-            f"📊 Spread: {format_percentage(opportunity['spread_percentage'], False)}\n"
-            f"💵 Profit Potential: {format_currency(opportunity['profit_potential'])}\n"
+            f"📊 Spread: {format_percentage(float(opportunity['spread_percentage']), False)}\n"
+            f"💵 Profit Potential: {format_currency(float(opportunity['profit_potential']))}\n"
             f"📈 ROI: {opportunity['roi_percentage']:.2f}%\n\n"
             f"🔄 Action Plan:\n"
-            f"1️⃣ BUY {opportunity['crypto']} at {format_currency(opportunity['buy_from_price'])}\n"
+            f"1️⃣ BUY {opportunity['crypto']} at {format_currency(float(opportunity['buy_from_price']))}\n"
             f"   📱 Platform: {opportunity['buy_from_platform']}\n"
             f"   👤 Merchant: {opportunity['buy_from_merchant']}\n\n"
-            f"2️⃣ SELL {opportunity['crypto']} at {format_currency(opportunity['sell_to_price'])}\n"
+            f"2️⃣ SELL {opportunity['crypto']} at {format_currency(float(opportunity['sell_to_price']))}\n"
             f"   📱 Platform: {opportunity['sell_to_platform']}\n"
             f"   👤 Merchant: {opportunity['sell_to_merchant']}\n\n"
             f"⚡ Max Amount: {opportunity['max_arbitrage_amount']:.0f} {opportunity['crypto']}\n"

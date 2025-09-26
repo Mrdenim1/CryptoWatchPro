@@ -96,14 +96,14 @@ class P2PDataProcessor:
                 # Only include profitable spreads (positive spreads)
                 if spread_absolute > 0:
                     # Calculate available amount for arbitrage (limited by smaller of the two offers)
-                    max_arbitrage_amount = min(best_buy_offer['available_amount'], 
-                                             best_sell_offer['available_amount'])
+                    max_arbitrage_amount = min(float(best_buy_offer['available_amount']), 
+                                             float(best_sell_offer['available_amount']))
 
                     # Calculate profit potential
                     profit_info = calculate_profit_potential(
-                        lowest_sell_price, 
-                        highest_buy_price, 
-                        max_arbitrage_amount
+                        float(lowest_sell_price), 
+                        float(highest_buy_price), 
+                        float(max_arbitrage_amount)
                     )
 
                     spread_data = {

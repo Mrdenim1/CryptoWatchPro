@@ -356,7 +356,7 @@ class P2PScraper:
                 'available_amount', 'min_limit', 'max_limit', 'payment_methods',
                 'merchant_name', 'completion_rate', 'orders_completed', 'link', 'timestamp'
             ]
-            return pd.DataFrame(columns=columns)
+            return pd.DataFrame(data=None, columns=columns)
 
 if __name__ == "__main__":
     scraper = P2PScraper()

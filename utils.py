@@ -77,7 +77,7 @@ def calculate_profit_potential(buy_price: float, sell_price: float, amount: floa
         "total_revenue": total_revenue
     }
 
-def safe_rate_limit(platform_config: Dict[str, Any], last_request_time: float = None) -> None:
+def safe_rate_limit(platform_config: Dict[str, Any], last_request_time: Optional[float] = None) -> None:
     """Apply rate limiting based on platform configuration"""
     if last_request_time is None:
         time.sleep(platform_config.get('rate_limit', 1.0))
@@ -143,7 +143,7 @@ def calculate_weighted_average_price(offers: pd.DataFrame, amount_col: str = 'av
         return offers['price'].mean()
     
     weighted_sum = (offers['price'] * offers[amount_col]).sum()
-    return weighted_sum / total_amount
+    return float(weighted_sum / total_amount)
 
 def get_market_depth(offers: pd.DataFrame, depth_levels: List[float] = [100, 500, 1000, 5000]) -> Dict[float, Dict[str, float]]:
     """Calculate market depth at different amount levels"""

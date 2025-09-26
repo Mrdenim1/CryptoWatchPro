@@ -1,0 +1,78 @@
+{
+  "alerts": [
+    {
+      "id": "alert_1758917694_USDC",
+      "timestamp": "2025-09-26T20:14:54.695488",
+      "crypto": "USDC",
+      "alert_type": "HIGH_PROFIT_ARBITRAGE",
+      "spread_percentage": 47.18840579710145,
+      "profit_potential": 7371.692992809201,
+      "roi_percentage": 47.18840579710145,
+      "buy_from": {
+        "platform": "Binance P2P",
+        "merchant": "Master_Cripto_Peru",
+        "price": 3.45,
+        "link": "https://p2p.binance.com/en/advertiserDetail?advertiserNo=s04849b149bfc300e940bdfd067691a10"
+      },
+      "sell_to": {
+        "platform": "Binance P2P",
+        "merchant": "BITCOIN_UNIVERSE",
+        "price": 5.078,
+        "link": "https://p2p.binance.com/en/advertiserDetail?advertiserNo=s53d24a12ba243938861f6c0e1d16b366"
+      },
+      "max_amount": 4528.0669489,
+      "urgency": "CRITICAL",
+      "message": "\ud83d\udea8 HIGH PROFIT OPPORTUNITY DETECTED! \ud83d\udea8\n\n\ud83d\udcb0 USDC Arbitrage Opportunity\n\ud83d\udcca Spread: 47.19%\n\ud83d\udcb5 Profit Potential: S/ 7371.6930\n\ud83d\udcc8 ROI: 47.19%\n\n\ud83d\udd04 Action Plan:\n1\ufe0f\u20e3 BUY USDC at S/ 3.4500\n   \ud83d\udcf1 Platform: Binance P2P\n   \ud83d\udc64 Merchant: Master_Cripto_Peru\n\n2\ufe0f\u20e3 SELL USDC at S/ 5.0780\n   \ud83d\udcf1 Platform: Binance P2P\n   \ud83d\udc64 Merchant: BITCOIN_UNIVERSE\n\n\u26a1 Max Amount: 4528 USDC\n\u23f0 Time: 2025-09-26 20:14:54"
+    },
+    {
+      "id": "alert_1758917694_BTC",
+      "timestamp": "2025-09-26T20:14:54.697876",
+      "crypto": "BTC",
+      "alert_type": "HIGH_PROFIT_ARBITRAGE",
+      "spread_percentage": 49.21749144212825,
+      "profit_potential": 7994.27453367978,
+      "roi_percentage": 49.21749144212826,
+      "buy_from": {
+        "platform": "Binance P2P",
+        "merchant": "MissNayely",
+        "price": 371937.977,
+        "link": "https://p2p.binance.com/en/advertiserDetail?advertiserNo=s1883c1b5cbc031719a50be9b58db76c9"
+      },
+      "sell_to": {
+        "platform": "Binance P2P",
+        "merchant": "BITCOIN_UNIVERSE",
+        "price": 554996.519,
+        "link": "https://p2p.binance.com/en/advertiserDetail?advertiserNo=s53d24a12ba243938861f6c0e1d16b366"
+      },
+      "max_amount": 0.04367059,
+      "urgency": "CRITICAL",
+      "message": "\ud83d\udea8 HIGH PROFIT OPPORTUNITY DETECTED! \ud83d\udea8\n\n\ud83d\udcb0 BTC Arbitrage Opportunity\n\ud83d\udcca Spread: 49.22%\n\ud83d\udcb5 Profit Potential: S/ 7994.2745\n\ud83d\udcc8 ROI: 49.22%\n\n\ud83d\udd04 Action Plan:\n1\ufe0f\u20e3 BUY BTC at S/ 371937.9770\n   \ud83d\udcf1 Platform: Binance P2P\n   \ud83d\udc64 Merchant: MissNayely\n\n2\ufe0f\u20e3 SELL BTC at S/ 554996.5190\n   \ud83d\udcf1 Platform: Binance P2P\n   \ud83d\udc64 Merchant: BITCOIN_UNIVERSE\n\n\u26a1 Max Amount: 0 BTC\n\u23f0 Time: 2025-09-26 20:14:54"
+    },
+    {
+      "id": "alert_1758917694_ETH",
+      "timestamp": "2025-09-26T20:14:54.700865",
+      "crypto": "ETH",
+      "alert_type": "HIGH_PROFIT_ARBITRAGE",
+      "spread_percentage": 49.810789659717585,
+      "profit_potential": 2999.0325760101196,
+      "roi_percentage": 49.81078965971758,
+      "buy_from": {
+        "platform": "Binance P2P",
+        "merchant": "pabravoyoBtcCHACLA",
+        "price": 13639.318,
+        "link": "https://p2p.binance.com/en/advertiserDetail?advertiserNo=s2d922587bbd539158cd9b698dee5fb8d"
+      },
+      "sell_to": {
+        "platform": "Binance P2P",
+        "merchant": "BITCOIN_UNIVERSE",
+        "price": 20433.17,
+        "link": "https://p2p.binance.com/en/advertiserDetail?advertiserNo=s53d24a12ba243938861f6c0e1d16b366"
+      },
+      "max_amount": 0.44143331,
+      "urgency": "CRITICAL",
+      "message": "\ud83d\udea8 HIGH PROFIT OPPORTUNITY DETECTED! \ud83d\udea8\n\n\ud83d\udcb0 ETH Arbitrage Opportunity\n\ud83d\udcca Spread: 49.81%\n\ud83d\udcb5 Profit Potential: S/ 2999.0326\n\ud83d\udcc8 ROI: 49.81%\n\n\ud83d\udd04 Action Plan:\n1\ufe0f\u20e3 BUY ETH at S/ 13639.3180\n   \ud83d\udcf1 Platform: Binance P2P\n   \ud83d\udc64 Merchant: pabravoyoBtcCHACLA\n\n2\ufe0f\u20e3 SELL ETH at S/ 20433.1700\n   \ud83d\udcf1 Platform: Binance P2P\n   \ud83d\udc64 Merchant: BITCOIN_UNIVERSE\n\n\u26a1 Max Amount: 0 ETH\n\u23f0 Time: 2025-09-26 20:14:54"
+    }
+  ],
+  "last_updated": "2025-09-26T20:14:54.702485",
+  "total_alerts": 3
+}
